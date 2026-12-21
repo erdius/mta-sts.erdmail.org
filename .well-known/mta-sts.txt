@@ -2,6 +2,4 @@ version: STSv1
 mode: testing
 mx: mail.protonmail.ch
 mx: mailsec.protonmail.ch
-mx: eu1-smtp.messagingengine.com
-mx: eu2-smtp.messagingengine.com
 max_age: 86400
